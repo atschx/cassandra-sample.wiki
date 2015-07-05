@@ -2,7 +2,10 @@
 
 ![cassandra-logo](http://cassandra.apache.org/media/img/cassandra_logo.png)
 
-[要解决的问题](http://atschx.github.io/tech/2015/07/01/im-topology-and-protocol-statistic.html)
+1. 一个基于cassandra接地气的示例项目
+2. step by step,show your code.
+
+[究竟要解决的什么问题](http://atschx.github.io/tech/2015/07/01/im-topology-and-protocol-statistic.html)
 
 **授人以渔**
 
