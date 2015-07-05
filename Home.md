@@ -1,5 +1,3 @@
-# 搅局者:Cassandra
-
 > 像风一样的女子,准备好就出发...
 
 ![cassandra-logo](http://cassandra.apache.org/media/img/cassandra_logo.png)
